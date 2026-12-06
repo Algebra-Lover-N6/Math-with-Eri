@@ -1,0 +1,16 @@
+---
+title: "Título de la reflexión"
+description: "Pregunta o idea central."
+author: "Irán Chávez"
+date: today
+categories: [Reflexiones]
+draft: true
+---
+
+## Contexto
+
+## Mi perspectiva
+
+## Preguntas abiertas
+
+## Lecturas y fuentes
