@@ -35,3 +35,32 @@ a:focus-visible, button:focus-visible { outline: 3px solid #a66c32; outline-offs
 .quarto-listing .listing-category { border-color: #b27d8b !important; }
 .nav-footer { border-top: 1px solid var(--eri-line); font-size: .85rem; }
 @media (max-width: 740px) { .eri-hero { grid-template-columns: 1fr; } .eri-topics { grid-template-columns: 1fr; } .eri-art { max-width: 230px; margin: 0 auto; } .eri-about { float: none; margin: auto; max-width: 70%; } }
+
+/* Entornos matemáticos y paleta adaptable */
+body.quarto-dark {
+  --eri-cream: #201b22;
+  --eri-wine: #efb4c7;
+  --eri-rose: #b77a92;
+  --eri-ink: #f2e8ed;
+  --eri-paper: #2d2530;
+  --eri-line: #59424f;
+}
+body.quarto-dark .navbar { background: #502b40 !important; }
+body.quarto-dark .eri-art { background: #b98c9a; }
+body.quarto-dark .eri-button { color: #241a22 !important; }
+body.quarto-dark a { color: var(--eri-wine); }
+body.quarto-dark a:hover { color: #ffd4e2; }
+.theorem, .proof, .eri-note {
+  margin: 1.4rem 0; padding: 1rem 1.25rem;
+  border: 1px solid var(--eri-line); border-left: 4px solid var(--eri-wine);
+  border-radius: 8px; background: var(--eri-paper);
+}
+.theorem .theorem-title, .proof .proof-title { color: var(--eri-wine); }
+.theorem.definition { border-left-color: #b77a92; }
+.theorem.example { border-left-color: #af884a; }
+.theorem.remark { border-left-color: #8193a4; }
+.proof { border-left-color: #6f9476; }
+.eri-note { border-left-color: var(--eri-rose); }
+.eri-note > :first-child { color: var(--eri-wine); }
+.theorem > :last-child, .proof > :last-child, .eri-note > :last-child { margin-bottom: 0; }
+body.quarto-dark img[src$=".svg"]:not(.navbar-logo) { background: #fffaf4; border-radius: 5px; }
