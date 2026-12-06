@@ -11,8 +11,34 @@ draft: true
 
 ## Definiciones
 
+::: {#def-principal}
+## Nombre de la definición
+
+Escribe aquí la definición.
+:::
+
 ## Resultados y demostraciones
+
+::: {#thm-principal}
+## Nombre del resultado
+
+Enunciado.
+:::
+
+::: {.proof}
+Demostración.
+:::
 
 ## Ejemplos
 
+::: {#exm-principal}
+Ejemplo.
+:::
+
+::: {.eri-note}
+**Nota de Eri.** Una observación útil.
+:::
+
 ## Referencias
+
+<!-- Cita con @hartshorne1977; la bibliografía se genera automáticamente. -->
