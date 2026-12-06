@@ -1,0 +1,12 @@
+---
+title: "Opiniones y reflexiones"
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  include:
+    categories: [Reflexiones]
+toc: false
+---
+
+Un lugar para pensar en la enseñanza, el aprendizaje, la investigación y el papel de las nuevas herramientas en matemáticas.

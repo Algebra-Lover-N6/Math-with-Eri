@@ -1,0 +1,49 @@
+---
+title: "Matemáticas con Eri"
+page-layout: full
+title-block-style: none
+toc: false
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  page-size: 8
+  feed: true
+---
+
+::: {.eri-hero}
+::: {.eri-copy}
+[CUADERNO MATEMÁTICO · ESTUDIO E INVESTIGACIÓN]{.eri-kicker}
+
+# Matemáticas con Eri {.unnumbered}
+
+*Notas sobre lo que estudio, aprendo e investigo.*
+
+Un rincón para compartir demostraciones, preguntas, lecturas e ideas sobre matemáticas, en compañía de Eri.
+
+[Explorar notas](notas.qmd){.eri-button} [Sobre el blog](about.qmd){.eri-link}
+:::
+::: {.eri-art}
+![](images/eri.svg){fig-alt="Ilustración provisional de una perrita negra con un pañuelo granate y un libro" width=260px}
+:::
+:::
+
+::: {.eri-topics}
+::: {.eri-topic}
+### [Geometría y álgebra](notas.qmd)
+Definiciones, ejemplos y demostraciones.
+:::
+::: {.eri-topic}
+### [Investigación](investigacion.qmd)
+Preguntas abiertas y avances verificables.
+:::
+::: {.eri-topic}
+### [Biblioteca](biblioteca.qmd)
+Libros, artículos y materiales útiles.
+:::
+:::
+
+## Últimas publicaciones

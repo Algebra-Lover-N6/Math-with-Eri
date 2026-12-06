@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+
+website:
+  title: "Matemáticas con Eri"
+  description: "Un cuaderno de estudio, ideas e investigación matemática."
+  site-url: https://algebra-lover-n6.github.io/matematicas-con-eri/
+  repo-url: https://github.com/Algebra-Lover-N6/matematicas-con-eri
+  favicon: images/eri.svg
+  search: true
+  navbar:
+    logo: images/eri.svg
+    logo-alt: "Eri, mascota del blog"
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: notas.qmd
+        text: Notas
+      - href: investigacion.qmd
+        text: Investigación
+      - href: biblioteca.qmd
+        text: Biblioteca
+      - href: opiniones.qmd
+        text: Opiniones
+      - href: about.qmd
+        text: Sobre el blog
+    right:
+      - icon: github
+        href: https://github.com/Algebra-Lover-N6/matematicas-con-eri
+        aria-label: GitHub
+  page-footer:
+    left: "Matemáticas con Eri · Irán Chávez"
+    right: "Hecho con Quarto y cariño por las matemáticas."
+
+lang: es
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    html-math-method: mathjax
+    toc: true
+    code-copy: true
+    smooth-scroll: true
+execute:
+  freeze: auto

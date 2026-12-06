@@ -1,0 +1,18 @@
+---
+title: "Investigación"
+toc: true
+---
+
+Este espacio está reservado para preguntas, experimentos, resultados demostrados y avances de investigación. Las siguientes líneas son temas de interés, no afirmaciones de resultados nuevos.
+
+## Geometría algebraica
+
+Morfismos étale, deformaciones y cohomología de haces.
+
+## Álgebra y K-teoría
+
+Módulos proyectivos, invariantes de Grothendieck y métodos homológicos.
+
+## Diario de trabajo
+
+Las entradas futuras distinguirán explícitamente entre **resultados demostrados**, **conjeturas** y **experimentos**. No se publicarán resultados inéditos sensibles sin revisión previa.

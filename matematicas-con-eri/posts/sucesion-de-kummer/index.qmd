@@ -1,0 +1,54 @@
+---
+title: "La sucesión exacta de Kummer"
+description: "Una primera nota sobre la importancia de la topología étale."
+author: "Irán Chávez"
+date: 2026-12-06
+categories: [Notas, Geometría algebraica, Cohomología étale]
+---
+
+## Enunciado
+
+Sea $X$ un esquema y sea $n\geq 1$ un entero invertible en $\mathcal O_X$. En el sitio étale pequeño de $X$ se tiene una sucesión exacta de haces abelianos
+
+$$
+1\longrightarrow \mu_n\longrightarrow \mathbb G_m
+\xrightarrow{u\mapsto u^n}\mathbb G_m\longrightarrow 1.
+$$
+
+Aquí $\mu_n$ es el haz de raíces $n$-ésimas de la unidad, y $\mathbb G_m(U)=\Gamma(U,\mathcal O_U)^\times$.
+
+## Demostración
+
+La identificación del núcleo es inmediata por definición. Para probar la sobreyectividad como morfismo de haces, basta comprobar que cada sección admite una raíz localmente para la topología étale.
+
+En un abierto afín $U=\operatorname{Spec}A$ de un objeto del sitio, sea $a\in A^\times$. Consideremos
+
+$$
+B=A[T]/(T^n-a).
+$$
+
+La extensión es finita libre de rango $n$, de modo que $\operatorname{Spec}B\to\operatorname{Spec}A$ es sobreyectiva. Además, la clase $t$ de $T$ es invertible y la derivada $nt^{n-1}$ también lo es. El criterio jacobiano para álgebras estándar étale muestra que este morfismo es étale. En esta cubierta se cumple $t^n=a$.
+
+Aplicando el argumento sobre una cubierta afín se obtiene la sobreyectividad de haces.
+
+## Consecuencia cohomológica
+
+La sucesión exacta larga y la identificación $H^1_{\mathrm{ét}}(X,\mathbb G_m)\cong\operatorname{Pic}(X)$ dan
+
+$$
+0\longrightarrow \Gamma(X,\mathcal O_X)^\times/(\Gamma(X,\mathcal O_X)^\times)^n
+\longrightarrow H^1_{\mathrm{ét}}(X,\mu_n)
+\longrightarrow \operatorname{Pic}(X)[n]\longrightarrow 0.
+$$
+
+Para un cuerpo $k$ de característica que no divide $n$, el grupo de Picard de $\operatorname{Spec}k$ es trivial y resulta
+
+$$
+H^1_{\mathrm{ét}}(\operatorname{Spec}k,\mu_n)\cong k^\times/(k^\times)^n.
+$$
+
+## Para seguir leyendo
+
+- [The Stacks Project](https://stacks.math.columbia.edu/), capítulo de cohomología étale, sección sobre la teoría de Kummer.
+
+Esta nota inicial es un texto de ejemplo, sujeto a revisión editorial antes de publicarlo.

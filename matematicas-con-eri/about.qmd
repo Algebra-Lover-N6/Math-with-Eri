@@ -1,0 +1,16 @@
+---
+title: "Sobre el blog"
+toc: false
+---
+
+::: {.eri-about}
+![](images/eri.svg){width=210px fig-alt="Mascota provisional de Matemáticas con Eri"}
+:::
+
+Soy Irán Chávez y este es un cuaderno abierto para compartir mi proceso de aprendizaje matemático. Me interesan la geometría algebraica, el álgebra conmutativa y la K-teoría.
+
+Eri, mi perrita negra, inspira el nombre y la identidad de este espacio. La ilustración actual es provisional y podrá reemplazarse por una basada en una fotografía suya.
+
+Mi intención es escribir con claridad y rigor, registrar las fuentes consultadas y distinguir los resultados conocidos de las ideas que todavía están en desarrollo.
+
+[Mi GitHub](https://github.com/Algebra-Lover-N6)

@@ -1,0 +1,15 @@
+---
+title: "Biblioteca matemática"
+---
+
+Una colección inicial de recursos de acceso público para estudiar y consultar.
+
+| Recurso | Área |
+|---|---|
+| [The Stacks Project](https://stacks.math.columbia.edu/) | Geometría algebraica |
+| [The Rising Sea, Ravi Vakil](https://math.stanford.edu/~vakil/216blog/) | Geometría algebraica |
+| [The K-book, Charles Weibel](https://sites.math.rutgers.edu/~weibel/Kbook.html) | K-teoría algebraica |
+| [Algebraic Topology, Allen Hatcher](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) | Topología algebraica |
+| [arXiv: Algebraic Geometry](https://arxiv.org/list/math.AG/recent) | Investigación reciente |
+
+Los enlaces remiten a recursos de sus autores o instituciones. Los materiales propios se añadirán conforme estén listos para compartir.

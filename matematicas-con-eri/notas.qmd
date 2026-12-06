@@ -1,0 +1,14 @@
+---
+title: "Notas de estudio"
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  filter-ui: true
+  include:
+    categories: [Notas]
+toc: false
+---
+
+Demostraciones, ejemplos y notas de lectura. Cada entrada indica el tema y los prerrequisitos cuando corresponde.

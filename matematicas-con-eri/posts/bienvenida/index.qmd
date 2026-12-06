@@ -1,0 +1,13 @@
+---
+title: "Bienvenidos a Matemáticas con Eri"
+description: "El comienzo de un cuaderno abierto de estudio e investigación."
+author: "Irán Chávez"
+date: 2026-12-06
+categories: [Reflexiones]
+---
+
+Este es un borrador de bienvenida para inaugurar el blog. La idea de Matemáticas con Eri es reunir notas de estudio, demostraciones, materiales y reflexiones que surgen al aprender matemáticas.
+
+Más que mostrar solamente respuestas terminadas, este espacio pretende conservar preguntas, ejemplos y caminos que ayudan a comprender los resultados.
+
+Eri, mi perrita negra, será la compañera simbólica de este recorrido.

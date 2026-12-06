@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title">
+<title id="title">Perrita negra con pañuelo granate y libro abierto</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M209 200q66-24 38-75" stroke="#242124" stroke-width="15" fill="none"/>
+<ellipse cx="151" cy="187" rx="64" ry="74" fill="#242124"/>
+<ellipse cx="103" cy="234" rx="28" ry="16" fill="#242124"/><ellipse cx="199" cy="234" rx="28" ry="16" fill="#242124"/>
+<path d="M99 57Q50 48 61 112q4 29 29 31l24-72M200 57q49-9 38 55-4 29-29 31l-24-72" fill="#1b191c"/>
+<ellipse cx="150" cy="100" rx="65" ry="58" fill="#2a272b"/>
+<ellipse cx="128" cy="92" rx="5.5" ry="7" fill="#fff3e3"/><ellipse cx="172" cy="92" rx="5.5" ry="7" fill="#fff3e3"/>
+<ellipse cx="150" cy="119" rx="29" ry="20" fill="#403941"/><path d="M140 114q10-7 20 0l-10 9Z" fill="#100f11"/>
+<path d="M150 123v4m0 0q-8 9-16 3m16-3q8 9 16 3" stroke="#201c20" stroke-width="2" fill="none"/>
+<path d="M106 145q44 20 88 0l-16 32-29 16-28-16Z" fill="#843b49"/><path d="M139 158l11 19 11-19" fill="none" stroke="#d9a5b3" stroke-width="2"/>
+<path d="M42 218q56-14 108 12 52-26 108-12v48q-55-14-108 10-53-24-108-10Z" fill="#843b49"/>
+<path d="M49 211q53-12 101 14 48-26 101-14v46q-53-12-101 13-48-25-101-13Z" fill="#fff8e8" stroke="#843b49" stroke-width="2"/>
+<path d="M150 225v45M62 226q37-4 71 12M62 238q37-4 71 12M167 238q34-16 71-12M167 250q34-16 71-12" fill="none" stroke="#d9a5b3" stroke-width="2"/>
+<g fill="#843b49" font-family="Georgia,serif" font-size="22"><text x="38" y="66">π</text><text x="245" y="57">∑</text><text x="137" y="26">∞</text></g>
+</g></svg>

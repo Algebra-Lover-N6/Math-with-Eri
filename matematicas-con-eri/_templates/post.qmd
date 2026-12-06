@@ -1,0 +1,18 @@
+---
+title: "Título de la publicación"
+description: "Una descripción breve."
+author: "Irán Chávez"
+date: today
+categories: [Notas]
+draft: true
+---
+
+## Motivación
+
+## Definiciones
+
+## Resultados y demostraciones
+
+## Ejemplos
+
+## Referencias
