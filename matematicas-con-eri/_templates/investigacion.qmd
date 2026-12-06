@@ -1,0 +1,20 @@
+---
+title: "Título de la nota de investigación"
+description: "Problema y avance."
+author: "Irán Chávez"
+date: today
+categories: [Investigación]
+draft: true
+---
+
+## Problema e hipótesis
+
+## Resultados demostrados
+
+## Conjeturas y obstáculos
+
+## Experimentos y reproducibilidad
+
+## Próximos pasos
+
+## Referencias
