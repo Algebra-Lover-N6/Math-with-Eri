@@ -1,0 +1,44 @@
+---
+title: "Diagramas con TikZ y PGFPlots"
+description: "Tres ejemplos de gráficos vectoriales en Quarto."
+author: "Irán Chávez"
+date: 2026-12-06
+categories: [Notas, LaTeX, Visualización]
+---
+
+## TikZ: un grafo camino
+
+```{.tikz}
+%%| filename: camino
+%%| caption: El grafo camino P_5.
+\begin{tikzpicture}
+  \draw[thick,red!60!black] (0,0)--(1,0)--(2,0)--(3,0)--(4,0);
+  \foreach \i in {0,...,4}
+    \filldraw[fill=red!20,draw=red!60!black] (\i,0) circle (3pt);
+\end{tikzpicture}
+```
+
+## TikZ-cd: un cuadrado conmutativo
+
+```{.tikz}
+%%| filename: cuadrado
+%%| additionalPackages: \usepackage{tikz-cd}
+\begin{tikzcd}
+ A \arrow[r,"f"] \arrow[d,"g"'] & B \arrow[d,"h"]\\
+ C \arrow[r,"k"'] & D
+\end{tikzcd}
+```
+
+## PGFPlots: la cúspide
+
+La parametrización es $x=t^2,\ y=t^3$.
+
+```{.tikz}
+%%| filename: cuspide
+%%| additionalPackages: \usepackage{pgfplots}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle,xlabel=$x$,ylabel=$y$,width=8cm,compat=1.18]
+\addplot[red!60!black,thick,domain=-1.4:1.4,samples=120,variable=\t] ({\t^2},{\t^3});
+\end{axis}
+\end{tikzpicture}
+```
