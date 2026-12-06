@@ -8,8 +8,8 @@ project:
 website:
   title: "Matemáticas con Eri"
   description: "Un cuaderno de estudio, ideas e investigación matemática."
-  site-url: https://algebra-lover-n6.github.io/matematicas-con-eri/
-  repo-url: https://github.com/Algebra-Lover-N6/matematicas-con-eri
+  site-url: https://algebra-lover-n6.github.io/Math-with-Eri/
+  repo-url: https://github.com/Algebra-Lover-N6/Math-with-Eri
   favicon: images/eri.svg
   search: true
   navbar:
@@ -30,7 +30,7 @@ website:
         text: Sobre el blog
     right:
       - icon: github
-        href: https://github.com/Algebra-Lover-N6/matematicas-con-eri
+        href: https://github.com/Algebra-Lover-N6/Math-with-Eri
         aria-label: GitHub
   page-footer:
     left: "Matemáticas con Eri · Irán Chávez"
