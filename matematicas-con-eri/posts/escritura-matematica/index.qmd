@@ -1,0 +1,55 @@
+---
+title: "Cómo escribir matemáticas en el blog"
+description: "Entornos numerados, macros y referencias bibliográficas."
+author: "Irán Chávez"
+date: 2026-12-06
+categories: [Notas, LaTeX]
+---
+
+## Entornos y referencias cruzadas
+
+::: {#def-afin}
+## Esquema afín
+
+Un esquema afín es un espacio localmente anillado isomorfo a $(\Spec A,\OO_{\Spec A})$ para algún anillo conmutativo unitario $A$.
+:::
+
+::: {#thm-cuerpo}
+## Espectro de un cuerpo
+
+Si $k$ es un cuerpo, $\Spec k$ consta de un único punto.
+:::
+
+::: {.proof}
+Los únicos ideales de $k$ son $(0)$ y $k$. El primero es primo y el segundo no es propio. Por tanto, $\Spec k=\{(0)\}$.
+:::
+
+La @def-afin y el @thm-cuerpo ilustran la numeración automática de resultados.
+
+::: {#exm-zn}
+El espacio $\Spec(\ZZ/6\ZZ)$ tiene dos puntos, correspondientes a los ideales primos generados por las clases de $2$ y $3$.
+:::
+
+::: {.eri-note}
+**Nota de Eri.** Un espectro con un único punto no tiene por qué ser el espectro de un cuerpo: considera $\Spec(k[\varepsilon]/(\varepsilon^2))$.
+:::
+
+## Macros
+
+$$
+\Hom_R(M,N),\quad \Ext_R^i(M,N),\quad
+\Tor_i^R(M,N),\quad \Pic(X),\quad \Gal(L/K).
+$$
+
+$$
+\AA^n_k,\quad \PP^n_k,\quad \ZZ,\quad \QQ,\quad \RR,\quad \CC.
+$$
+
+## Lecturas recomendadas
+
+Para esquemas y álgebra conmutativa, véanse @hartshorne1977 y @atiyahmacdonald1969.
+
+## Referencias
+
+::: {#refs}
+:::
