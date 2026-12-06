@@ -39,7 +39,9 @@ website:
 lang: es
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
     css: styles.css
     html-math-method: mathjax
     toc: true
@@ -48,7 +50,10 @@ format:
 execute:
   freeze: auto
 
+bibliography: references.bib
+
 filters:
+  - filters/eri-math.lua
   - tikz
 
 tikz:
