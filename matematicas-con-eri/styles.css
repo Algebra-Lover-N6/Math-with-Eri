@@ -64,3 +64,7 @@ body.quarto-dark a:hover { color: #ffd4e2; }
 .eri-note > :first-child { color: var(--eri-wine); }
 .theorem > :last-child, .proof > :last-child, .eri-note > :last-child { margin-bottom: 0; }
 body.quarto-dark img[src$=".svg"]:not(.navbar-logo) { background: #fffaf4; border-radius: 5px; }
+
+/* SVG de TikZ incrustado: sin dependencias de archivos externos. */
+svg.tikz-svg { display: block; max-width: 100%; height: auto; margin: 1rem auto; }
+body.quarto-dark svg.tikz-svg { background: #fffaf4; padding: .5rem; border-radius: 5px; }
