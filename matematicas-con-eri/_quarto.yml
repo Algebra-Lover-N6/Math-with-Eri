@@ -58,3 +58,4 @@ filters:
 
 tikz:
   cache: true
+  embed: inline
