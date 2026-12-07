@@ -55,3 +55,17 @@ Desde esta carpeta, ejecuta `python3 nuevo_articulo.py "Mi título" --tipo nota 
 Usa los entornos nativos de Quarto (`#thm-`, `#lem-`, `#def-`, `#prp-`, `#exm-`, `.proof`) y `.eri-note`. Las macros de `filters/eri-math.lua` se expanden en fórmulas Markdown, no en los bloques TikZ. Las abreviaturas `\AA` y `\PP` se reservan aquí para espacios afines y proyectivos. Cita con `@hartshorne1977` o las claves de `references.bib`.
 
 Para TikZ local necesitas pdflatex, los paquetes correspondientes e Inkscape. El selector de tema claro/oscuro está en la navegación. Consulta `posts/escritura-matematica/index.qmd` para ejemplos.
+
+## Publicaciones en PDF y gráficos interactivos
+
+Los documentos de `posts/` heredan `posts/_metadata.yml`: Quarto genera HTML y PDF a partir de la misma fuente, y la versión HTML ofrece el enlace de descarga de PDF. Las páginas del menú siguen siendo HTML. Para compilar ambos formatos:
+
+```bash
+quarto render
+```
+
+Para generar solo la vista web local: `quarto preview --to html`. Para generar un PDF concreto: `quarto render posts/laboratorio-interactivo/index.qmd --to pdf`.
+
+Si faltan paquetes TeX en Linux Mint, instala los necesarios para tu distribución de TeX. En GitHub Actions se usa TeX Live de Ubuntu con soporte de español, amsmath, TikZ, PGFPlots y fuentes Latin Modern.
+
+Consulta `posts/laboratorio-interactivo/index.qmd` para reutilizar los ejemplos JSXGraph y Plotly. Las bibliotecas JavaScript se cargan desde CDN con versiones fijadas solamente en la publicación que las utiliza. No se requiere Python ni Jupyter. Los gráficos interactivos se colocan dentro de `::: {.content-visible when-format="html"}`; las alternativas estáticas en `::: {.content-visible when-format="pdf"}`. El PDF no contiene interactividad. Usa identificadores HTML distintos si añades varios gráficos al mismo artículo.
