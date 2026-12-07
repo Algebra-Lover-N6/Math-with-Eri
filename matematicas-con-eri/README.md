@@ -69,3 +69,14 @@ Para generar solo la vista web local: `quarto preview --to html`. Para generar u
 Si faltan paquetes TeX en Linux Mint, instala los necesarios para tu distribución de TeX. En GitHub Actions se usa TeX Live de Ubuntu con soporte de español, amsmath, TikZ, PGFPlots y fuentes Latin Modern.
 
 Consulta `posts/laboratorio-interactivo/index.qmd` para reutilizar los ejemplos JSXGraph y Plotly. Las bibliotecas JavaScript se cargan desde CDN con versiones fijadas solamente en la publicación que las utiliza. No se requiere Python ni Jupyter. Los gráficos interactivos se colocan dentro de `::: {.content-visible when-format="html"}`; las alternativas estáticas en `::: {.content-visible when-format="pdf"}`. El PDF no contiene interactividad. Usa identificadores HTML distintos si añades varios gráficos al mismo artículo.
+
+## Comentarios Giscus
+
+Los comentarios se configuran únicamente para las publicaciones, con reacciones, interfaz en español, temas claro y oscuro y una discusión asociada a la ruta de cada artículo.
+
+1. En Settings → General → Features, habilita Discussions.
+2. Instala https://github.com/apps/giscus únicamente en Math-with-Eri. En https://giscus.app/es, comprueba que el repositorio es válido y que existe la categoría Announcements (tipo Announcements). Si eliges otra categoría, actualiza `_templates/giscus.yml`.
+3. En Settings → Secrets and variables → Actions → Variables, crea una variable de repositorio `GISCUS_ENABLED` con el valor `true`.
+4. En Actions → Publicar Matemáticas con Eri → Run workflow, ejecuta la rama main. El flujo añade la configuración de Giscus a los metadatos de las publicaciones durante la compilación y verifica que el script esté presente antes del despliegue.
+
+La variable evita que una instalación incompleta de Giscus bloquee el sitio. Para desactivar comentarios, ponla en `false` y vuelve a ejecutar el workflow. La vista previa local no incluye comentarios por defecto. Los PDF no contienen el widget interactivo. Los comentarios requieren una cuenta de GitHub y se moderan desde Discussions.
