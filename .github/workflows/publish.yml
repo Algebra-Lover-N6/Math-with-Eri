@@ -18,7 +18,16 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Instalar LaTeX y conversor SVG
         run: sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-pictures texlive-fonts-recommended texlive-lang-spanish lmodern latexmk inkscape
+      - name: Activar comentarios Giscus si están habilitados
+        if: vars.GISCUS_ENABLED == 'true'
+        run: |
+          printf '\n' >> matematicas-con-eri/posts/_metadata.yml
+          cat matematicas-con-eri/_templates/giscus.yml >> matematicas-con-eri/posts/_metadata.yml
       - run: quarto render matematicas-con-eri
+      - name: Verificar integración Giscus
+        if: vars.GISCUS_ENABLED == 'true'
+        run: |
+          grep -q 'giscus.app/client.js' matematicas-con-eri/_site/posts/escritura-matematica/index.html
       - name: Comprobar HTML y PDF de ejemplo
         run: |
           test -s matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
