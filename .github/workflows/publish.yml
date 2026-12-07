@@ -26,6 +26,17 @@ jobs:
           test -s matematicas-con-eri/_site/posts/escritura-matematica/index.pdf
           grep -q 'eri-jsx' matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
           grep -q 'eri-plotly' matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
+      - name: Verificar los tres diagramas TikZ incrustados
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path("matematicas-con-eri/_site/posts/tikz-pgfplots/index.html")
+          html = p.read_text(encoding="utf-8")
+          count = len(re.findall(r'<svg\b[^>]*\bclass="[^"]*\btikz-svg\b', html, re.S))
+          assert count >= 3, f"Se esperaban tres SVG TikZ; encontrados: {count}"
+          print(f"SVG TikZ verificados: {count}")
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: matematicas-con-eri/_site
