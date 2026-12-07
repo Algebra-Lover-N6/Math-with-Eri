@@ -1,0 +1,13 @@
+# Se añade a posts/_metadata.yml al activar GISCUS_ENABLED.
+comments:
+  giscus:
+    repo: Algebra-Lover-N6/Math-with-Eri
+    category: Announcements
+    mapping: pathname
+    reactions-enabled: true
+    input-position: top
+    loading: lazy
+    language: es
+    theme:
+      light: light
+      dark: dark_dimmed
