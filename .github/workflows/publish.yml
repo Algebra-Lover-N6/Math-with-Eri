@@ -19,6 +19,13 @@ jobs:
       - name: Instalar LaTeX y conversor SVG
         run: sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-pictures texlive-fonts-recommended texlive-lang-spanish lmodern latexmk inkscape
       - run: quarto render matematicas-con-eri
+      - name: Comprobar HTML y PDF de ejemplo
+        run: |
+          test -s matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
+          test -s matematicas-con-eri/_site/posts/laboratorio-interactivo/index.pdf
+          test -s matematicas-con-eri/_site/posts/escritura-matematica/index.pdf
+          grep -q 'eri-jsx' matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
+          grep -q 'eri-plotly' matematicas-con-eri/_site/posts/laboratorio-interactivo/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: matematicas-con-eri/_site
