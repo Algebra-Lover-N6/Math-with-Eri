@@ -1,2 +1,21 @@
 toc: true
 code-fold: false
+format:
+  html: default
+  pdf:
+    pdf-engine: pdflatex
+    documentclass: article
+    papersize: a4
+    fontsize: 11pt
+    geometry: margin=2.5cm
+    colorlinks: true
+    linkcolor: Maroon
+    urlcolor: Maroon
+    citecolor: Maroon
+    include-in-header:
+      text: |
+        \usepackage{amsmath,amssymb}
+        \usepackage{lmodern}
+        \definecolor{Maroon}{HTML}{843B49}
+    toc: false
+format-links: true
